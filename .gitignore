@@ -1,0 +1,30 @@
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+appsettings.Development.json
+
+# Node / Vue
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.flutter/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
